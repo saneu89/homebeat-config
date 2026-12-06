@@ -11,7 +11,7 @@
     "hinweis": "Felder, die mit _ beginnen, und unbekannte Felder werden ignoriert. Keine Schlüssel oder Passwörter eintragen – die Datei ist öffentlich."
   },
   "schemaVersion": 1,
-  "configVersion": "2026-12-05",
+  "configVersion": "2026-12-06",
   "youtube": { "clientOrder": ["YTMUSIC", "ANDROID_VR", "TV", "IOS", "WEB_EMBEDDED"] },
   "disabledAttempts": [],
   "disabledSources": [],
