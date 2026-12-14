@@ -22,7 +22,7 @@
   "timeoutsMs": { "streamAttempt": 12000, "search": { "yt": 10000 } },
   "app": {
     "latestVersion": "0.3.0",
-    "downloadUrl": "https://expo.dev/accounts/sascha-18/projects/homebeat/builds/75dfa258-51d7-4ded-aba7-351bcd1e5ac7", 
+    "downloadUrl": "https://expo.dev/accounts/sascha-18/projects/homebeat/builds/f65aafc9-bf11-4c4f-b5c4-f5be167acace", 
     "message": "Neue Version mit automatischen Updates."
   }
 }
