@@ -21,7 +21,7 @@
   },
   "timeoutsMs": { "streamAttempt": 12000, "search": { "yt": 10000 } },
   "app": {
-    "latestVersion": "0.7.0",
+    "latestVersion": "0.7.1",
     "downloadUrl": "https://expo.dev/accounts/sascha-18/projects/homebeat/builds/bd3b32bc-237e-47fb-935b-c9e52aa2a96c", 
     "message": "Playlisten änderbar, Suchen von Songs, Entfernen der Offline Playlist."
   }
