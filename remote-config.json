@@ -23,6 +23,6 @@
   "app": {
     "latestVersion": "0.7.1",
     "downloadUrl": "https://expo.dev/accounts/sascha-18/projects/homebeat/builds/bd3b32bc-237e-47fb-935b-c9e52aa2a96c", 
-    "message": "Playlisten änderbar, Suchen von Songs, Entfernen der Offline Playlist."
+    "message": "Neu: Songs erkennen, Playlist-Bilder, Lautstärkeregler. Downloads findest du jetzt in den Einstellungen. Einfach über die alte App installieren, nicht vorher löschen."
   }
 }
