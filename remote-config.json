@@ -21,8 +21,8 @@
   },
   "timeoutsMs": { "streamAttempt": 12000, "search": { "yt": 10000 } },
   "app": {
-    "latestVersion": "0.7.1",
-    "downloadUrl": "https://expo.dev/accounts/sascha-18/projects/homebeat/builds/bd3b32bc-237e-47fb-935b-c9e52aa2a96c", 
-    "message": "Neu: Songs erkennen, Playlist-Bilder, Lautstärkeregler. Downloads findest du jetzt in den Einstellungen. Einfach über die alte App installieren, nicht vorher löschen."
+    "latestVersion": "0.7.2",
+    "downloadUrl": "https://expo.dev/accounts/sascha-18/projects/homebeat/builds/1d96a9c3-0290-4573-b08a-c6a1dfef0b72",
+    "message": "Neu: Songs erkennen, Playlist-Bilder, Lautstärkeregler, Startseite aufräumen. Leere Player-Kachel behoben. Downloads findest du jetzt in den Einstellungen. Einfach über die alte App installieren, nicht vorher löschen."
   }
 }
